@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: #e1a0f1;
+    color: #000000;
+    overflow-x: hidden;
+    text-align: center;
+}
+
+/* Navbar */
+.navbar {
+    backdrop-filter: blur(24px);
+    box-shadow: #000000;
+    color: white;
+    padding: 10px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.navbar-container img {
+    border-radius: 8px;
+}
+
+.navbar-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.bar {
+    height: 3px;
+    width: 25px;
+    background-color: white;
+    margin: 4px 0;
+}
+
+.navbar-menu {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.link {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.link:hover {
+    color: #000000;
+}
+
+/* Intro Section */
+.intro-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px 20px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.intro-text {
+    max-width: 500px;
+    font-size: 50px;
+    line-height: 1.6;
+    animation: fadeIn 1.5s ease-in;
+    margin-left: -150px;
+}
+
+.intro-photo img {
+    border-radius: 10px;
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.intro-photo img:hover {
+    transform: scale(1.05);
+}
+
+/* Projects Section */
+.projects-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.projects-title {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.divider {
+    width: 60px;
+    height: 4px;
+    background-color: #333;
+    margin: 0 auto 30px auto;
+    border: none;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 0 20px;
+}
+
+.project-item {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.project-item:hover {
+    transform: translateY(-5px);
+}
+
+.project-image {
+    width: 100%;
+    border-radius: 8px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.photo-label {
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* About Section */
+.about-page {
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 40px;
+    max-width: 700px;
+    width: 100%;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    animation: fadeIn 1.2s ease-in;
+    text-align: center;
+    margin: 0 auto;
+    margin-top: 120px;
+}
+
+.about-title {
+    font-size: 2.5rem;
+    color: #000000;
+    margin-bottom: 10px;
+}
+
+.about-divider {
+    width: 60px;
+    height: 4px;
+    background-color: #000000;
+    margin: 0 auto 30px auto;
+    border: none;
+}
+
+.about-content p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #444;
+    padding: 0 10px;
+    text-align: center;
+}
+
+/* Optional animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Footer */
+.footer-section {
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+}
+
+.footer-divider {
+    width: 40px;
+    height: 3px;
+    background-color: rgb(0, 0, 0);
+    margin: 10px auto;
+    border: none;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+/* Responsive Navbar */
+@media (max-width: 768px) {
+    .navbar-toggle {
+        display: flex;
+    }
+
+    .navbar-menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: #444;
+        margin-top: 10px;
+    }
+
+    .navbar-menu.active {
+        display: flex;
+    }
+
+    .link {
+        padding: 10px;
+    }
+}
